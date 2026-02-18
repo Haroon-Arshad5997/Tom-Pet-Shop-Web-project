@@ -1,0 +1,382 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    user-select: none;
+}
+
+.nav-link{
+    font-family: Chilanka;
+    font-weight: 400;
+    color: black;
+}
+
+.btn{
+    padding: 1.5rem;
+    font-family: Chilanka;
+    font-weight: 400;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.carousel-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.slide1-maintheader{
+    font-family: Montserrat; 
+    text-transform: uppercase; 
+    font-weight: 500; 
+    color: goldenrod;
+    font-size: 20px;
+}
+
+.slide1-mainttext{
+    line-height: 3.5rem;
+    font-family: Chilanka; 
+    text-transform: capitalize; 
+    font-weight: 400;
+    font-size: 3.5rem;
+}
+
+.Accessories-section{
+    gap: 30px;
+}
+
+.Accessories-svg{
+    width: 10vw;
+}
+
+.Accessories-title{
+    font-family: Chilanka;
+    font-weight: 400;
+    font-size: 2vw;
+    margin-top: 1vw;
+}
+
+.Selection-Title{
+    font-family: Chilanka;
+    font-size: 2.5rem;
+}
+
+.card{
+    width: 30vw;
+}
+
+.card-title{
+    font-family: Chilanka;
+    font-weight: 600;
+}
+
+.Ratings{
+    width: 6vw;
+}
+
+.Price{
+    font-family: Montserrat;
+    color: #dead6f;
+    font-size: 140%;
+}
+
+.btn-AddToCart{
+    border-radius: 8px;
+    background-color: transparent;
+    font-family: Chilanka;
+    border: 2px solid gray;
+    color: gray;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+
+.Petname-btn{
+    margin-left: 2%;
+    margin-right: 2%;
+    background-color: transparent;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 2px solid gray;
+    font-family: Chilanka;
+    text-transform: uppercase;
+    transition: 0.5s ease-in-out;
+}
+
+.Petname-btn:hover{
+    border-color: goldenrod;
+}
+
+.Quote-decoration{
+    line-height: 90%;
+    font-family: Syne;
+    font-size: 800%;
+    color: rgb(187, 187, 187);
+    float: right;
+}
+
+.Quote-text{
+    width: 60vw;
+}
+
+.Quote-text{
+    font-family: Chilanka;
+    font-size: 150%;
+    color: rgb(145, 145, 145);
+}
+
+.Autor-Name{
+    color: rgb(145, 145, 145);
+    font-family: Chilanka;
+    font-size: 100%;
+}
+
+/* Media Quary*/
+/* Laptop L 1024px */
+@media (max-width:1440px) {
+    .slide1-maintheader{
+        font-family: Montserrat; 
+        text-transform: uppercase; 
+        font-weight: 500; 
+        color: goldenrod;
+        font-size: 20px;
+    }
+
+    .slide1-mainttext{
+        line-height: 3.5rem;
+        font-family: Chilanka; 
+        text-transform: capitalize; 
+        font-weight: 400;
+        font-size: 3.5rem;
+    }
+
+    .btn{
+        font-family: Chilanka;
+        font-weight: 400;
+        font-size: 20px;
+        text-transform: uppercase;
+        padding: 1.5rem;
+    }
+
+    .Accessories-section{
+        gap: 80px;
+    }
+
+    .Selection-Title{
+        font-family: Chilanka;
+        font-size: 2.5rem;
+    }
+
+    .card{
+        width: 30vw;
+    }
+
+    .Ratings{
+        width: 6vw;
+    }
+
+    .btn-AddToCart{
+        border-radius: 8px;
+        background-color: transparent;
+        font-family: Chilanka;
+        border: 2px solid gray;
+        color: gray;
+        text-transform: uppercase;
+        font-size: 20px;
+    }
+}
+/* Tablet 768px */
+@media (max-width: 768px) {
+    .slide1-maintheader{
+        font-family: Montserrat; 
+        text-transform: uppercase; 
+        font-weight: 500; 
+        color: goldenrod;
+        font-size: 16px;
+    }
+
+    .slide1-mainttext{
+        line-height: 2.5rem;
+        font-family: Chilanka; 
+        text-transform: capitalize; 
+        font-weight: 400;
+        font-size: 2.5rem;
+    }
+    
+    .btn{
+        line-height: 1.5rem;
+        font-family: Chilanka;
+        font-weight: 400;
+        font-size: 16px;
+        text-transform: uppercase;
+        padding: 1rem;
+    }
+
+    .Accessories-section{
+        gap: 80px;
+    }
+
+    .Selection-Title{
+        font-family: Chilanka;
+        font-size: 2rem;
+    }
+
+    .card{
+        width: 30vw;
+    }
+
+    .Ratings{
+        width: 8vw;
+    }
+
+    .btn-AddToCart{
+        border-radius: 8px;
+        background-color: transparent;
+        font-family: Chilanka;
+        border: 2px solid gray;
+        color: gray;
+        text-transform: uppercase;
+        font-size: 16px;
+    }
+}
+/* Mobile L  425px */
+@media (max-width: 425px) {
+    .slide1-maintheader{
+        font-family: Montserrat; 
+        text-transform: uppercase; 
+        font-weight: 500; 
+        color: goldenrod;
+        font-size: 10px;
+    }
+
+    .slide1-mainttext{
+        line-height: 1.5rem;
+        font-family: Chilanka; 
+        text-transform: capitalize; 
+        font-weight: 400;
+        font-size: 1.2rem;
+    }
+    
+    .btn{
+        font-family: Chilanka;
+        font-weight: 400;
+        font-size: 8px;
+        text-transform: uppercase;
+        padding: 0.1rem;
+    }
+
+    .btn svg{
+        width: 4vw;
+    }
+
+    .Accessories-section{
+        gap: 30px;
+    }
+
+    .Selection-Title{
+        font-family: Chilanka;
+        font-size: 1.2rem;
+    }
+
+    .card{
+        width: 50vw;
+    }
+
+    .Ratings{
+        width: 13vw;
+    }
+    
+    .Quote-text{
+        font-family: Chilanka;
+        font-size: 100%;
+        color: rgb(145, 145, 145);
+    }
+
+    .Autor-Name{
+        color: rgb(145, 145, 145);
+        font-family: Chilanka;
+        font-size: 80%;
+    }
+}
+/* Mobile M 375px */
+@media (max-width:375px) {
+    .slide1-maintheader{
+        font-family: Montserrat; 
+        text-transform: uppercase; 
+        font-weight: 500; 
+        color: goldenrod;
+        font-size: 10px;
+    }
+
+    .slide1-mainttext{
+        line-height: 1.5rem;
+        font-family: Chilanka; 
+        text-transform: capitalize; 
+        font-weight: 400;
+        font-size: 1.2rem;
+    }
+    
+    .btn{
+        font-family: Chilanka;
+        font-weight: 400;
+        font-size: 6px;
+        text-transform: uppercase;
+        padding: 0.2rem;
+    }
+
+    .btn svg{
+        width: 3vw;
+    }
+
+    .Selection-Title{
+        font-family: Chilanka;
+        font-size: 1rem;
+    }
+}
+/* Mobile S 320px */
+@media (max-width:320px) {
+    .slide1-maintheader{
+        font-family: Montserrat; 
+        text-transform: uppercase; 
+        font-weight: 500; 
+        color: goldenrod;
+        font-size: 8px;
+    }
+
+    .slide1-mainttext{
+        line-height: 1.2rem;
+        font-family: Chilanka; 
+        text-transform: capitalize; 
+        font-weight: 400;
+        font-size: 1rem;
+    }
+    
+    .btn{
+        font-family: Chilanka;
+        font-weight: 400;
+        font-size: 6px;
+        text-transform: uppercase;
+        padding: 0.1rem 0.3rem 0.1rem 0.3rem;
+    }
+
+    .btn svg{
+        width: 3vw;
+    }   
+
+    .Selection-Title{
+        font-family: Chilanka;
+        font-size: 1rem;
+    }
+
+    .card-title{
+        font-family: Chilanka;
+        font-weight: 600;
+        font-size: 5vw;
+    }
+
+    .Price{
+        font-family: Montserrat;
+        color: #dead6f;
+        font-size: 100%;
+    }
+}
